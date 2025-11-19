@@ -1,17 +1,31 @@
+import {
+	Card,
+	CardContent,
+	CardHeader,
+	CardTitle,
+} from "@/components/shadcnui/card";
+import UrlInputField from "@/components/UrlInputField";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-	title: "Nextjs Starter Frontend",
-	description: "Production grade Next.js starter template",
+	title: "URL Shortener",
+	description: "Home page of URL Shortener App",
 };
 
 const page = () => {
 	return (
 		<section className="grid h-[90dvh] place-items-center">
-			<div className="space-y-2 text-center">
-				<h1 className="text-5xl font-semibold">Nextjs Starter Frontend</h1>
-				<h2 className="text-3xl">Production grade Next.js starter template</h2>
-			</div>
+			<Card className="w-[400px]">
+				<CardHeader className="flex flex-col items-center text-center">
+					<CardTitle className="text-2xl">Shorten your URL</CardTitle>
+					<p className="text-xs">
+						Turn any long URL into a memorable short link in seconds
+					</p>
+				</CardHeader>
+				<CardContent>
+					<UrlInputField />
+				</CardContent>
+			</Card>
 		</section>
 	);
 };
