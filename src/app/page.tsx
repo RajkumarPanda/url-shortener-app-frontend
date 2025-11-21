@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const page = () => {
 	return (
-		<section className="grid h-[90dvh] place-items-center">
+		<section className="flex h-[90dvh] items-center justify-center">
 			<Card className="w-[400px]">
 				<CardHeader className="flex flex-col items-center text-center">
 					<CardTitle className="text-2xl">Shorten your URL</CardTitle>
